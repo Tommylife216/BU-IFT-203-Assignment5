@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lan="eng">
+    <head>
+          <title>David's About Page</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            transition: background-color 0.5s ease;
+            padding-left: 20px;
+            margin: 0px;
+            }
+
+    #colorToggle{
+        display: none;
+    }
+
+    label{
+        padding: 5px 5px;
+        background: black;
+        color:white;
+        border-radius: 15px;
+        cursor: pointer;
+        font-weight: normal;
+    }
+
+    #colorToggle:checked ~ * {
+        background-color:black;
+        color: white;
+    }
+
+    #pagecontainer {
+        width: 220vh;
+        height: 150vh;
+    }
+    </style>
+    </head>
+    <body>
+        <input type="checkbox" id="colorToggle">
+        <div id="pagecontainer">
+        <h1>MY ABOUT PAGE</h1>
+        
+        <img src = "David.jpg" height = "420" width = "330" title = "David" />
+        <p><b>NAME: </b>Enendu David Chidiebere</p>
+        <p><b>GENDER: Male</b></p>
+        <p><b>UNIVERSITY: Babcock</b></p>
+        <p><b>MATRIC NO: </b>24/2265</p>
+        <p><b>DEPARTMENT: </b>Information Technology</p>
+        <br></br>
+
+        
+        <label for="colorToggle">Dark mode</label>
+        <br></br>
+        
+        <a href = "Myhomepage.html">Back to Home Page</a>
+        </div>
+    </body>
+<html>
